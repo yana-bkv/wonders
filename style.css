@@ -1,0 +1,361 @@
+body {
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    margin: 0;
+}
+
+:root {
+    --primary-color: #0578FF;
+    --primary-dark-grey: #90A3BF;
+    --primary-grey: #E5EFFC;
+}
+
+h1 {
+    font-size: 64px;
+    font-weight: bold;
+    margin: 0;
+}
+
+li {
+    list-style: none;
+}
+
+/*Header*/
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 64px;
+    background-color: var(--primary-grey);
+
+    max-height: 116px;
+}
+
+.logo {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.logo img {
+    width: 73px;
+    height: 30px;
+}
+.logo span {
+    font-size: 34px;
+}
+
+.navigation ul {
+    display: flex;
+    width: 560px;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 20px;
+}
+
+.navigation li {
+    float: right;
+}
+
+.navigation li a {
+    text-decoration: none;
+    color: black;
+}
+.navigation li a:hover {
+    cursor: pointer;
+    color: rgba(0, 0, 0, 0.56);
+}
+
+/* RESERVATION section*/
+
+.main {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--primary-grey);
+
+    padding: 0 60px;
+}
+
+.main-content {
+    padding-top: 64px;
+}
+
+.main-content p {
+    padding: 32px 0;
+}
+
+.main-image {
+    margin: auto;
+}
+
+.main-image img {
+    width: 640px;
+    transform: scale(-1, 1);
+}
+
+/* RESERVATION SECTION FORMS*/
+
+.first-form-question {
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4px 16px;
+    border-radius: 10px;
+}
+
+.first-form-question .how-many-people {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.reservation-form h3 {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+::placeholder {
+    color: var(--primary-dark-grey);
+}
+
+.second-form-question {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.second-form-question div {
+    width: 100%;
+}
+
+.second-form-question input {
+    border: none;
+    color: var(--primary-dark-grey);
+    padding: 16px 24px;
+    width: 83%;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.second-form-question input:focus {
+    outline: none;
+}
+
+.third-form-question {
+    padding: 24px 0;
+}
+
+.reservation-form button {
+    background-color: var(--primary-color);
+    border: none;
+    color: white;
+    padding: 20px 24px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+}
+
+/*Results section*/
+.results {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 64px 60px;
+
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.results div {
+    text-align: center;
+}
+
+.results h2 {
+    font-weight: bold;
+    font-size: 50px;
+    margin: 0;
+}
+
+.results span {
+    font-weight: normal;
+    font-size: 20px;
+}
+
+/* GALLERY */
+.gallery {
+    padding: 64px;
+}
+
+.gallery img {
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+    object-position: 40% 50%;
+    object-fit: cover;
+}
+
+.gallery-content {
+    display: grid;
+    gap: 32px;
+    grid-template-columns: 2fr 3fr;
+}
+
+.gallery .gallery-right, .gallery .gallery-left {
+    display: grid;
+    gap: 32px;
+    /*align-items: stretch;*/
+}
+
+.gallery-left {
+    grid-template-rows: 1fr 1fr;
+}
+
+.gallery-right {
+    grid-template-rows: 1fr 22em;
+}
+
+.gallery .gallery-right__top {
+    display: grid;
+    grid-template-columns: 3fr 4fr;
+    gap: 32px;
+}
+
+/* APP LINKS */
+.app-links {
+    display: flex;
+    background-color: #FFC501;
+    min-height: 40vh;
+    flex-direction: column;
+
+    padding: 50px 20%;
+}
+
+.app-links-header {
+    padding: 64px 0;
+    text-align: center;
+}
+
+.links {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-content: space-between;
+    place-items: center;
+    width: 100%;
+    padding-bottom: 64px;
+}
+
+.links img {
+    height: 50px;
+}
+
+/* FAQ section */
+.faq {
+    padding: 100px 170px;
+}
+
+.faq-content {
+    padding-top: 64px;
+}
+
+.faq-question {
+    font-size: 18px;
+    color: #202020;
+
+    background-color: white;
+    border: none;
+    padding: 0;
+
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    line-height: 120%;
+}
+
+.faq-answer p {
+    line-height: 140%;
+}
+
+/* CONTACT */
+
+.contact {
+    background-image: linear-gradient(to bottom, #fff 50%, var(--primary-color) 50%);
+    padding-bottom: 64px;
+}
+
+.contact-box {
+    background-color: #fff;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.4);
+    width: 40%;
+    height: auto;
+    margin: auto;
+    text-align: center;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 60px;
+}
+
+.contact-box span {
+    font-size: 28px;
+}
+
+.contact-box small {
+    font-size: 18px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 64px;
+}
+
+.footer-logo {
+    font-size: 34px;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+}
+
+.footer-links li {
+    padding-bottom: 16px;
+    padding-right: 64px;
+}
+
+.list-head {
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 24px;
+}
+
+footer p {
+    margin: 0;
+}
+
+.rights {
+    font-weight: 500;
+    font-size: 16px;
+}
