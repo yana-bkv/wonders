@@ -1,0 +1,145 @@
+/* For width 1150px : */
+@media only screen and (max-width: 1150px) {
+    .navigation ul {
+        width: 400px
+    }
+
+    /*    RESERVATION */
+    .main-image {
+        display: none;
+    }
+}
+
+/* For width 760px : */
+@media only screen and (max-width: 800px) {
+    .navigation ul {
+        display: none;
+    }
+
+    .responsive-navigation {
+        display: flex;
+        flex-direction: column;
+        padding: 60px 0 0 20px;
+
+        font-size: 48px;
+        background-color: var(--primary-color);
+        transition: border-bottom 2s linear;
+    }
+
+    .responsive-navigation a {
+        color: white;
+        display: inline-block;
+    }
+
+    .responsive-navigation a::after {
+        content: '';
+        display: block;
+        height: 2px;
+        background: white;
+
+        opacity: 0;
+        transform: scaleX(0);
+        transform-origin: left;
+
+        transition:
+                transform 0.3s ease,
+                opacity 0.3s ease 1.5s; /* delay fade-out */
+    }
+
+    .responsive-navigation a:hover::after {
+        opacity: 1;
+        transform: scaleX(1);
+        transition-delay: 0s;
+    }
+
+
+    .burger-menu {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+
+        border: none;
+        background-color: #fff;
+    }
+
+    .burger-line {
+        background-color: var(--primary-color);
+        height: 2px;
+        width: 26px;
+
+    }
+
+    #second-line-burger {
+        width: 60%;
+    }
+
+/*    Results */
+
+    .results {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 64px;
+    }
+
+/*    Gallery */
+    .gallery-content {
+        grid-template-columns: 1fr;
+    }
+
+
+/* APP LINKS */
+
+    .links {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+        width: 80%;
+        margin: 0 auto;
+    }
+
+    .item-1 {
+        grid-column: 1 / -1;   /* spans both columns */
+        justify-self: center; /* centers the element */
+    }
+
+    .app-links h1 {
+        font-size: 40px;
+    }
+
+    .app-links {
+        padding: 50px 10%;
+    }
+
+/*    FAQ */
+    .faq {
+        padding: 100px 50px;
+    }
+
+/*    CONTACT */
+    .contact-box {
+        width: 50%;
+    }
+
+/*    FOOTER */
+    .footer-content {
+        flex-direction: column;
+        gap: 40px;
+        padding-bottom: 20px;
+    }
+
+    .footer-links ul {
+        padding-left: 0;
+    }
+}
+
+/* Burger menu animation */
+#first-line-burger, #third-line-burger {
+    transition: transform 0.3s ease;
+}
+
+.first-line-burger-rotation {
+    transform: rotate(45deg);
+
+}
+
+.third-line-burger-rotation {
+    transform: rotate(-45deg) translate(5px, -5px);
+}
